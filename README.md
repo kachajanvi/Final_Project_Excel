@@ -1,5 +1,8 @@
 # Final_Project_Excel
 
+# Video Explanation
+https://drive.google.com/file/d/1zkpOaq0OfB9GboKqV6VEZ3f5OYzSQ957/view?usp=sharing
+
 📊 SALES DATA ANALYTICS & EXECUTIVE DASHBOARD
 
 Turning raw transaction data into meaningful business insights
